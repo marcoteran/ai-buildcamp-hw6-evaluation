@@ -1,0 +1,25 @@
+Human/judge alignment: results_judged_improved.json
+Total compared: 31
+Human bad count: 1
+Judge bad count: 10
+TP: 1 | FP: 9 | FN: 0 | TN: 21
+Accuracy: 0.7097
+Precision for bad: 0.1
+Recall for bad: 1.0
+Disagreement count: 9
+
+Almond milk scenario:
+Human label: good
+Judge label: bad
+Judge reasoning: The assistant response speculates about using almond milk as a substitute for regular milk in pancakes, but there is no pancake recipe in the provided records, nor any mention of almond milk or any related substitutes. Thus, the response does not have factual support in the database, making it "bad".
+
+Disagreement questions:
+Can I substitute almond milk in the pancakes?
+What recipe uses eggplant and coconut milk?
+I need a quick vegetarian lunch.
+Which recipes are vegan?
+Can I replace eggs with flax eggs in Banana Pancakes?
+Can I make the Caesar Salad without anchovies?
+How many calories are in the Greek Salad?
+How long does Chocolate Lava Cake cook?
+Can I make Fish and Chips in an air fryer instead of frying?

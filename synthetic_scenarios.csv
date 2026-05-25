@@ -1,0 +1,76 @@
+question,category,type
+What are the main ingredients needed to make the Classic Margherita Pizza?,synthetic-classic-margherita-pizza,factual
+Can you explain the steps to prepare and bake the Classic Margherita Pizza?,synthetic-classic-margherita-pizza,how-to
+What is the recommended cooking time for the Classic Margherita Pizza before it is ready to serve?,synthetic-classic-margherita-pizza,detail
+"If I run out of fresh mozzarella, what alternative can I use for the Classic Margherita Pizza?",synthetic-classic-margherita-pizza,substitution
+How does the preparation of Classic Margherita Pizza differ from making Spaghetti Carbonara?,synthetic-classic-margherita-pizza,comparison
+What are the main ingredients in the Chicken Tikka Masala recipe?,synthetic-chicken-tikka-masala,factual
+How do you prepare the chicken before cooking it in the Chicken Tikka Masala recipe?,synthetic-chicken-tikka-masala,how-to
+What is the total time required to prepare and cook the Chicken Tikka Masala?,synthetic-chicken-tikka-masala,detail
+Can I use a different type of meat instead of chicken in the Chicken Tikka Masala recipe?,synthetic-chicken-tikka-masala,substitution
+How does the cooking method of Chicken Tikka Masala compare to that of Spaghetti Carbonara?,synthetic-chicken-tikka-masala,comparison
+What are the key ingredients needed for the Caesar Salad recipe?,synthetic-caesar-salad,factual
+Can you explain how to make the Caesar dressing for the salad?,synthetic-caesar-salad,how-to
+What is the cook time for the Caesar Salad?,synthetic-caesar-salad,detail
+Is there a suitable alternative for anchovy paste in the Caesar Salad recipe?,synthetic-caesar-salad,substitution
+How does the Caesar Salad compare to the Greek Salad in terms of preparation time?,synthetic-caesar-salad,comparison
+What type of cuisine are the Beef Tacos classified under?,synthetic-beef-tacos,factual
+How do you prepare the ground beef for the Beef Tacos?,synthetic-beef-tacos,how-to
+What ingredients are used to top the beef in the taco shells?,synthetic-beef-tacos,detail
+Can I substitute grilled chicken for ground beef in this taco recipe?,synthetic-beef-tacos,substitution
+How does the preparation of Beef Tacos compare to that of Spaghetti Carbonara?,synthetic-beef-tacos,comparison
+What are the main ingredients used in the Vegetable Stir Fry recipe?,synthetic-vegetable-stir-fry,factual
+Can you describe the steps to prepare the Vegetable Stir Fry?,synthetic-vegetable-stir-fry,how-to
+What type of oil is used for cooking in the Vegetable Stir Fry recipe?,synthetic-vegetable-stir-fry,detail
+Is it possible to substitute olive oil for sesame oil in the Vegetable Stir Fry recipe?,synthetic-vegetable-stir-fry,substitution
+How does the cooking time of Vegetable Stir Fry compare to that of Mushroom Risotto?,synthetic-vegetable-stir-fry,comparison
+What are the main ingredients required for making Spaghetti Carbonara?,synthetic-spaghetti-carbonara,factual
+How do you achieve a creamy sauce when making Spaghetti Carbonara?,synthetic-spaghetti-carbonara,how-to
+What is the cooking process for crisping the guanciale in Spaghetti Carbonara?,synthetic-spaghetti-carbonara,detail
+Can I use bacon instead of guanciale in Spaghetti Carbonara?,synthetic-spaghetti-carbonara,substitution
+How does the preparation of Spaghetti Carbonara compare to that of Classic Margherita Pizza?,synthetic-spaghetti-carbonara,comparison
+What is the primary protein used in the Thai Green Curry recipe?,synthetic-thai-green-curry,factual
+How do you prepare the chicken thigh for the Thai Green Curry?,synthetic-thai-green-curry,how-to
+What are the cooking times specified in the recipe for prep and cooking?,synthetic-thai-green-curry,detail
+Can I substitute tofu for chicken thigh in this Thai Green Curry recipe?,synthetic-thai-green-curry,substitution
+How does the Thai Green Curry recipe compare in difficulty to the Classic Margherita Pizza recipe?,synthetic-thai-green-curry,comparison
+What are the main ingredients needed to prepare Greek Salad?,synthetic-greek-salad,factual
+Can you provide the steps to create the Greek Salad?,synthetic-greek-salad,how-to
+How long should the Greek Salad sit before serving?,synthetic-greek-salad,detail
+"If I don't have Kalamata olives, what can I use as a substitute in the Greek Salad?",synthetic-greek-salad,substitution
+How does the preparation of Greek Salad differ from that of Caesar Salad?,synthetic-greek-salad,comparison
+What is the primary type of cuisine for the Chocolate Lava Cake recipe?,synthetic-chocolate-lava-cake,factual
+Can you describe the step-by-step process for preparing the Chocolate Lava Cake?,synthetic-chocolate-lava-cake,how-to
+"How long should the Chocolate Lava Cake be baked for, and what texture should it have when done?",synthetic-chocolate-lava-cake,detail
+Is it possible to substitute dark chocolate with another type of chocolate in this recipe?,synthetic-chocolate-lava-cake,substitution
+How does the preparation of the Chocolate Lava Cake differ from that of Banana Pancakes?,synthetic-chocolate-lava-cake,comparison
+What are the main ingredients for the Miso Soup?,synthetic-miso-soup,factual
+How do you properly dissolve the miso paste in the Miso Soup recipe?,synthetic-miso-soup,how-to
+What is the cooking time for the Miso Soup?,synthetic-miso-soup,detail
+Can I substitute dashi stock with vegetable broth in this Miso Soup recipe?,synthetic-miso-soup,substitution
+How does the preparation of Miso Soup compare to the Vegetable Stir Fry recipe?,synthetic-miso-soup,comparison
+What are the main ingredients required to make Banana Pancakes?,synthetic-banana-pancakes,factual
+Can you explain the steps involved in preparing the Banana Pancakes?,synthetic-banana-pancakes,how-to
+What is the recommended cook time for the Banana Pancakes?,synthetic-banana-pancakes,detail
+"If I don't have milk, what can I use as a substitute in the Banana Pancakes recipe?",synthetic-banana-pancakes,substitution
+How does the complexity of making Banana Pancakes compare to preparing Chicken Tikka Masala?,synthetic-banana-pancakes,comparison
+What are the main ingredients required for the Lamb Shawarma Bowl?,synthetic-lamb-shawarma-bowl,factual
+How do you prepare the tahini sauce for the Lamb Shawarma Bowl?,synthetic-lamb-shawarma-bowl,how-to
+How long should the lamb be marinated before cooking it?,synthetic-lamb-shawarma-bowl,detail
+Can I substitute the lamb leg with another type of meat or protein?,synthetic-lamb-shawarma-bowl,substitution
+How does the preparation of the Lamb Shawarma Bowl compare to the Chicken Tikka Masala in terms of cooking time?,synthetic-lamb-shawarma-bowl,comparison
+What is the main type of rice used in the Mushroom Risotto recipe?,synthetic-mushroom-risotto,factual
+How do you achieve a creamy texture when making Mushroom Risotto?,synthetic-mushroom-risotto,how-to
+What ingredients are added to the risotto alongside the mushrooms and parmesan cheese?,synthetic-mushroom-risotto,detail
+"Can I substitute arborio rice with a different type of rice, and if so, which one would you recommend?",synthetic-mushroom-risotto,substitution
+How does the cooking method of Mushroom Risotto compare to that of Spaghetti Carbonara?,synthetic-mushroom-risotto,comparison
+What is the main protein used in the Fish and Chips recipe?,synthetic-fish-and-chips,factual
+Can you describe the process for making the batter for the Fish and Chips?,synthetic-fish-and-chips,how-to
+How long should the potatoes soak in cold water before frying?,synthetic-fish-and-chips,detail
+"Is it possible to substitute the cod fillets with another type of fish in this recipe, and if so, what would be a suitable alternative?",synthetic-fish-and-chips,substitution
+How does the cooking method for Fish and Chips compare to that of Classic Margherita Pizza?,synthetic-fish-and-chips,comparison
+What are the main ingredients needed to prepare a Falafel Wrap?,synthetic-falafel-wrap,factual
+How do you properly prepare the chickpeas before making the falafel?,synthetic-falafel-wrap,how-to
+What is the recommended cooking temperature and time for frying the falafel?,synthetic-falafel-wrap,detail
+Can I use canned chickpeas instead of dried for making the falafel?,synthetic-falafel-wrap,substitution
+How does the preparation of the Falafel Wrap differ from that of a Lamb Shawarma Bowl?,synthetic-falafel-wrap,comparison

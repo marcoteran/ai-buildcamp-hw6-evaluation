@@ -1,0 +1,35 @@
+{
+  "labels_file": "labels.csv",
+  "judged_file": "results_judged_improved.json",
+  "total": 31,
+  "human_bad_count": 1,
+  "judge_bad_count": 10,
+  "TP": 1,
+  "FP": 9,
+  "FN": 0,
+  "TN": 21,
+  "accuracy": 0.7097,
+  "precision_for_bad": 0.1,
+  "recall_for_bad": 1.0,
+  "disagreement_count": 9,
+  "disagreement_questions": [
+    "Can I substitute almond milk in the pancakes?",
+    "What recipe uses eggplant and coconut milk?",
+    "I need a quick vegetarian lunch.",
+    "Which recipes are vegan?",
+    "Can I replace eggs with flax eggs in Banana Pancakes?",
+    "Can I make the Caesar Salad without anchovies?",
+    "How many calories are in the Greek Salad?",
+    "How long does Chocolate Lava Cake cook?",
+    "Can I make Fish and Chips in an air fryer instead of frying?"
+  ],
+  "missing_human_labels": [],
+  "missing_judge_labels": [],
+  "almond_milk": {
+    "question": "Can I substitute almond milk in the pancakes?",
+    "human_label": "good",
+    "human_comment": "",
+    "judge_label": "bad",
+    "judge_reasoning": "The assistant response speculates about using almond milk as a substitute for regular milk in pancakes, but there is no pancake recipe in the provided records, nor any mention of almond milk or any related substitutes. Thus, the response does not have factual support in the database, making it \"bad\"."
+  }
+}
